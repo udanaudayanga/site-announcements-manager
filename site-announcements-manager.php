@@ -14,3 +14,8 @@
 if ( ! defined( 'ABSPATH' ) ) {
     exit; // Exit if accessed directly.
 }
+
+require_once plugin_dir_path( __FILE__ ) . 'includes/post-types/class-sam-announcement-post-type.php';
+require_once plugin_dir_path( __FILE__ ) . 'includes/meta/class-sam-announcement-dates.php';
+require_once plugin_dir_path( __FILE__ ) . 'includes/meta/class-sam-announcement-metabox.php';
+require_once plugin_dir_path( __FILE__ ) . 'includes/helpers/class-sam-announcement-visibility.php';
